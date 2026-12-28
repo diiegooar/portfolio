@@ -1,0 +1,7 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "include": [".astro/types.d.ts", "**/*"],
+  // The Worker has its own config: it runs on Cloudflare, not in a browser,
+  // so it must not see browser types such as `document`.
+  "exclude": ["dist", "worker", "vitest.config.ts"]
+}
